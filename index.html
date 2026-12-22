@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #eaf2f8;
+            margin: 0;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 500px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #23466b;
+        }
+
+        select, button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 15px;
+            border-radius: 6px;
+            font-size: 16px;
+        }
+
+        select {
+            border: 1px solid #ccc;
+        }
+
+        button {
+            background: #2471a3;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1a5276;
+        }
+
+        #output {
+            margin-top: 25px;
+            padding: 15px;
+            border-radius: 8px;
+            background: #f4f8fb;
+            text-align: left;
+            min-height: 40px;
+        }
+
+        .error {
+            color: #c0392b;
+        }
+
+        .success {
+            color: #1e8449;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Weather Dashboard</h1>
+        <p>Select a city to check its current weather.</p>
+
+        <select id="city">
+            <option value="14.5995,120.9842">Manila</option>
+            <option value="51.5072,-0.1276">London</option>
+            <option value="35.6762,139.6503">Tokyo</option>
+        </select>
+
+        <button id="fetchButton">Fetch Weather</button>
+
+        <div id="output">
+            Weather information will appear here.
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
